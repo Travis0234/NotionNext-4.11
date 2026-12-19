@@ -14,6 +14,8 @@
       if (text === '邀请码注册') kind = 'invite';
       else if (text === '官方注册') kind = 'official';
       if (!kind || a.classList.contains('reg-btn')) return;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
       a.classList.add('reg-btn', 'reg-btn-' + kind);
       a.classList.add(pair === 0 ? 'reg-btn-square' : 'reg-btn-round');
       seenInPair++;
