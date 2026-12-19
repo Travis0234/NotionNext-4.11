@@ -6,3 +6,51 @@
 .fa-info:before {
     content: "\f05a";
 }
+
+/* 注册按钮：由 custom.js 按链接文字（官方注册/邀请码注册）加 class。
+   第一对（文章开头）方形，后续（正文介绍）圆角。
+   邀请码注册 = 实心强调主按钮；官方注册 = 描边次按钮。 */
+a.reg-btn {
+  display: inline-block;
+  margin: 6px 10px 6px 0;
+  padding: 9px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none !important;
+  border: 2px solid #425aef;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+  vertical-align: middle;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+a.reg-btn-square { border-radius: 8px; }
+a.reg-btn-round { border-radius: 999px; }
+a.reg-btn-invite {
+  background: #425aef;
+  color: #fff !important;
+  padding: 11px 28px;
+  font-size: 16px;
+  box-shadow: 0 4px 14px rgba(66, 90, 239, .35);
+}
+a.reg-btn-invite:hover {
+  background: #3550e0;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(66, 90, 239, .45);
+}
+a.reg-btn-official {
+  background: transparent;
+  color: #425aef !important;
+}
+a.reg-btn-official:hover {
+  background: rgba(66, 90, 239, .08);
+  transform: translateY(-1px);
+}
+.dark a.reg-btn { border-color: #7d92ff; }
+.dark a.reg-btn-invite { background: #5b74f5; color: #fff !important; box-shadow: 0 4px 14px rgba(91, 116, 245, .4); }
+.dark a.reg-btn-official { color: #a9b8ff !important; }
+.dark a.reg-btn-official:hover { background: rgba(125, 146, 255, .14); }
+@media (max-width: 480px) {
+  a.reg-btn { padding: 9px 18px; font-size: 14px; }
+  a.reg-btn-invite { padding: 11px 22px; font-size: 15px; }
+}
