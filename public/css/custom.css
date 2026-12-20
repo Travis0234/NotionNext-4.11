@@ -46,10 +46,23 @@ a.reg-btn-official:hover {
   background: rgba(66, 90, 239, .08);
   transform: translateY(-1px);
 }
+a.reg-btn-backup {
+  background: transparent;
+  color: #425aef !important;
+  border-style: dashed;
+  opacity: .85;
+}
+a.reg-btn-backup:hover {
+  background: rgba(66, 90, 239, .08);
+  transform: translateY(-1px);
+  opacity: 1;
+}
 .dark a.reg-btn { border-color: #7d92ff; }
 .dark a.reg-btn-invite { background: #5b74f5; color: #fff !important; box-shadow: 0 4px 14px rgba(91, 116, 245, .4); }
 .dark a.reg-btn-official { color: #a9b8ff !important; }
 .dark a.reg-btn-official:hover { background: rgba(125, 146, 255, .14); }
+.dark a.reg-btn-backup { color: #a9b8ff !important; }
+.dark a.reg-btn-backup:hover { background: rgba(125, 146, 255, .14); }
 @media (max-width: 480px) {
   a.reg-btn { padding: 9px 18px; font-size: 14px; }
   a.reg-btn-invite { padding: 11px 22px; font-size: 15px; }
